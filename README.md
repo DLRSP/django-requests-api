@@ -113,6 +113,7 @@ Public GitHub projects that reference **django-requests-api** / `requests_api` (
 
 <!-- used-in:auto-start -->
 - ![GitHub stars](https://img.shields.io/github/stars/DLRSP/django-iubenda?label=%E2%AD%90&style=flat-square) [django-iubenda](https://github.com/DLRSP/django-iubenda#readme) — Django application for privacy and cookies policy managed by Iubenda.
+[![Docs](https://img.shields.io/badge/docs-GitHub_Pages-blue)](https://dlrsp.github.io/django-requests-api/)
 <!-- used-in:auto-end -->
 
 Missing a project? Open a PR or run the workflow manually in your fork.
